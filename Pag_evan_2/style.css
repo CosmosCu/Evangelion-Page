@@ -1,0 +1,379 @@
+.body {
+    background-color: #A877C8;
+}
+
+#barra {
+    background: #A877C8;
+}
+
+#button {
+    background: #F7BB2A;
+}
+
+#enlace {
+    text-decoration: none;
+    color: black;
+    font-size: 25px;
+}
+
+#info {
+    background: black;
+}
+
+#titulo {
+    background: #66BBD9;
+    color: black;
+    width: 35%;
+    min-width: 300px;
+    font-size: 50px;
+    border-radius: 20px;
+}
+
+#footer {
+    background: black;
+}
+
+#enlace:hover {
+    -webkit-transform: scale(1.1);
+    transform: scale(1.1);
+    color: #A877C8;
+}
+
+
+/*Después de mandar a Emiliano*/
+
+#bot {
+    background: #A2DA5A;
+}
+
+#men_nav {
+    background: #66BBD9;
+    color: black;
+    width: 35%;
+    min-width: 300px;
+    height: auto;
+    border-radius: 20px;
+}
+
+#bot_nav {
+    font-size: 20px;
+}
+
+.carousel-item {
+    width: 100%;
+    height: 500px;
+    -webkit-background-size: cover;
+    -moz-background-size: cover;
+    -o-background-size: cover;
+    background-size: cover;
+}
+
+@media (max-width: 600px) {
+    .carousel-item {
+        height: 280px;
+    }
+}
+
+#btn_group {
+    width: 100%;
+    justify-content: center;
+}
+
+.body_or {
+    background: #66BBD9;
+}
+
+
+/*
+Colores
+#A2DA5A Ver
+#66BBD9 Azul
+#F7BB2A Nar
+#A877C8 Mor_Fu
+#A2B2DF Mor_Cla
+*/
+
+
+/*Emiliano*/
+
+
+/*Estilos página 3*/
+
+.bodyP3 {
+    background: #FF0000;
+}
+
+#tittleP3 {
+    font-family: 'Times New Roman', Times, serif;
+    color: white;
+    background: black;
+    border-radius: 17px;
+    width: 67%;
+    min-width: 67%;
+    margin: auto;
+    height: auto;
+    border-width: 7px;
+    border: #035397 5px solid;
+    padding-bottom: 7px;
+    text-align: center;
+    font-size: 60px;
+}
+
+#parrafoP3 {
+    font-size: 25px;
+    width: 90%;
+    margin: auto;
+    justify-content: center;
+    margin-top: 14px;
+    font-family: 'Noto Sans', sans-serif;
+    color: whitesmoke;
+    margin-bottom: 20px;
+}
+
+#parrafoP301 {
+    font-size: 25px;
+    width: 90%;
+    margin: auto;
+    justify-content: center;
+    margin-top: 27px;
+    font-family: 'Noto Sans', sans-serif;
+    color: black;
+}
+
+#h1P3 {
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+    color: whitesmoke;
+}
+
+#h1P3ALT {
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+    color: black;
+    background: blanchedalmond;
+    border: blanchedalmond 4px solid;
+    border-radius: 17px;
+    width: 67%;
+    margin: auto;
+    height: auto;
+}
+
+#h1P3ALT2 {
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+    color: black;
+    background: #A2DBFA;
+    border: #A2DBFA 4px solid;
+    border-radius: 17px;
+    width: 67%;
+    margin: auto;
+    height: auto;
+    margin-top: 25px;
+}
+
+#h2P3ALT2 {
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+    color: black;
+    background: #A2DBFA;
+    border: #A2DBFA 4px solid;
+    border-radius: 17px;
+    width: 41%;
+    margin: auto;
+    height: auto;
+    margin-top: 25px;
+}
+
+#parrafoTAR2 {
+    font-family: 'Cantarell', sans-serif;
+    font-size: 25px;
+    width: 80%;
+    margin-top: auto;
+    margin-right: 20%;
+    margin-left: 10%;
+    justify-content: center;
+    background: whitesmoke;
+    color: black;
+    border: black 2px solid;
+    border-radius: 16px;
+}
+
+.centrar {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#imagenes {
+    width: 580px;
+    height: 280px;
+    margin-bottom: 3px;
+    filter: saturate(180%);
+}
+
+#imagenesPRUEBA {
+    width: 100%;
+    height: 100%;
+    margin-bottom: 3px;
+    background: url("Imagenes/P5/Personajes.jpg");
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+#pieIMG {
+    font-size: 16px;
+    font-family: 'Noto Sans', sans-serif;
+    color: black;
+}
+
+#pieIMGW {
+    font-size: 16px;
+    font-family: 'Noto Sans', sans-serif;
+    color: white;
+}
+
+
+/*Estilos de la página 4*/
+
+#tittle1E {
+    background: #ffffff;
+    color: black;
+    border-radius: 17px;
+    width: 50%;
+    margin: auto;
+    height: auto;
+    font-family: 'Cantarell', sans-serif;
+    border-width: 7px;
+    border: black 3px solid;
+    padding-bottom: 7px;
+}
+
+#parrafo1E {
+    font-family: 'Cantarell', sans-serif;
+    font-size: 25px;
+    width: 80%;
+    margin: auto;
+    justify-content: center;
+    margin-top: 27px;
+}
+
+#parrafoTAR {
+    font-family: 'Cantarell', sans-serif;
+    font-size: 25px;
+    width: 80%;
+    margin-top: auto;
+    margin-right: 20%;
+    margin-left: 10%;
+    justify-content: center;
+}
+
+#parrafoSLID {
+    background: #ccc5c5;
+    color: black;
+    border-radius: 17px;
+    width: 40%;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    margin-left: auto;
+    margin-right: auto;
+    font-family: 'Cantarell', sans-serif;
+    border-width: 7px;
+    border: black 3px solid;
+    padding-bottom: 7px;
+    text-align: center;
+}
+
+.bodyP4 {
+    background-color: #66BBD9;
+}
+
+#tittle5E {
+    background: #ccc5c5;
+    color: black;
+    border-radius: 17px;
+    width: 65%;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    margin-left: auto;
+    margin-right: auto;
+    height: auto;
+    font-family: 'Cantarell', sans-serif;
+    border-width: 7px;
+    border: black 3px solid;
+    padding-bottom: 7px;
+    text-align: center;
+}
+
+#tittle2E {
+    background: #FFFFFF;
+    color: black;
+    border-radius: 17px;
+    width: 35%;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    margin-left: auto;
+    margin-right: auto;
+    height: auto;
+    font-family: 'Cantarell', sans-serif;
+    border-width: 7px;
+    border: black 3px solid;
+    padding-bottom: 7px;
+    text-align: center;
+}
+
+#tittle3E {
+    background: #FF4C29;
+    text-align: center;
+    color: black;
+    width: 35%;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    margin-left: auto;
+    margin-right: auto;
+    height: auto;
+    font-family: 'Cantarell', sans-serif;
+    border-width: 7px;
+    border: black 3px solid;
+    padding-bottom: 7px;
+    border-radius: 14px;
+}
+
+#li1E {
+    font-family: 'Cantarell', sans-serif;
+    font-size: 18px;
+}
+
+#centrardiv {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#imageKHARA {
+    width: 430px;
+    height: 180px;
+    margin-bottom: 17px;
+    margin-top: 20px;
+}
+
+.tittleP3 {
+    font-family: 'Times New Roman', Times, serif;
+    color: white;
+    background: black;
+    border-radius: 17px;
+    width: 67%;
+    min-width: 67%;
+    margin: auto;
+    height: auto;
+    border-width: 7px;
+    border: #035397 5px solid;
+    padding-bottom: 7px;
+    text-align: center;
+    font-size: 60px;
+}
+
+#bot_2 {
+    background: #A2DA5A;
+}

@@ -1,0 +1,517 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-F3w7mX95PdgyTmZZMECAngseQB83DfGTowi0iMjiWaeVhAn4FJkqJByhZMI3AhiU" crossorigin="anonymous">
+    <link href="style.css" rel="stylesheet" type="text/css">
+
+    <title>OST</title>
+</head>
+
+<body class="body">
+
+    <!--Sección título/navbar-->
+    <nav class="navbar navbar-expand-md navbar-dark bg-dark sticky-top bg-gradient">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html" style="font-size: 30px;">Inicio</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0" style="font-size: 20px;">
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle active" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Contenido
+            </a>
+                        <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                            <li class="dropdown-item-text"><strong>Canciones</strong></li>
+                            <li><a class="dropdown-item" href="#1">A cruel angel's thesis</a></li>
+                            <li><a class="dropdown-item" href="#2">Fly me to the moon</a></li>
+                            <li><a class="dropdown-item" href="#3">KOMM, SUSSER TOD</a></li>
+                            <li><a class="dropdown-item" href="#4">One Last Kiss</a></li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                            <li><a class="dropdown-item" href="#carousel">¿Dónde escuchar?</a></li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                            <li><a class="dropdown-item" href="#footer">Contacto</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="Orden.html">Orden</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="Rebuild.html">Rebuilds</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="Hideaki.html">Creador</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="Personajes.html">Personajes</a>
+                    </li>
+                </ul>
+                <form class="d-flex">
+                    <input class="form-control me-2 bg-dark text-light" type="text">
+                    <button type="submit" class="btn btn-dark" type="submit">Buscar</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+
+    <!--Info-->
+    <div id="info" class="container-fluid text-black p-4">
+        <h4 class="display-4 text-center pt-2 border-bottom" style="color: white; font-family: 'Times New Roman', Times, serif;">Música de la saga</h4>
+        <p class="lead text-center pt-2" style="font-size: 23px; color: white; font-family: 'Times New Roman', Times, serif;">
+            Aunque la mayor parte de la música fue compuesta por <a href="https://es.wikipedia.org/wiki/Shir%C5%8D_Sagisu" target="_blank" style="color: white;">Shiro Sagisu</a>, tanto en el anime como en todas las películas, también hay gente extra involucrada
+            en la composición de temas como la muy famosa intro,
+            <em>A cruel angel's thesis</em>, que fue compuesta por <a href="https://evangelion.fandom.com/es/wiki/Hidetoshi_Sato" target="_blank" style="color: white;">Hidetoshi Sato</a>, o también podemos hablar sobre la outro, escrita en 1954 por
+            <a href="https://es.wikipedia.org/wiki/Bart_Howard" target="_blank" style="color: white;">Bart Howard</a>, <em>Fly me to the moon</em>, aunque el nombre original era "In other worlds".
+        </p>
+        <!-- Button trigger modal -->
+        <div class="row p-3">
+            <div class="col-12 text-center">
+                <button type="button" class="btn btn-light" data-bs-toggle="modal" data-bs-target="#modal" style="font-size: 25px;">
+            ¿Dónde escucharla?
+        </button>
+
+                <!-- Modal -->
+                <div class="modal fade" id="modal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                    <div class="modal-dialog modal-dialog-centered">
+                        <div class="modal-content">
+                            <div class="modal-header">
+                                <h5 class="modal-title" id="exampleModalLabel">¿Dónde escuchar?</h5>
+                                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                            </div>
+                            <div class="modal-body">
+                                <p>Prácticamente toda la música puede ser encontrada tanto en youtube como en spotify, puede encontrar los enlaces en la sección "¿Dónde escuchar?", en el apartado de "Contenido" en la barra de navegación superior.</p>
+                            </div>
+                            <div class="modal-footer">
+                                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!--Colapsable + card-->
+        <div class="d-grid gap-2 col-2 mx-auto">
+            <button class="btn btn-light" type="button" data-bs-toggle="collapse" data-bs-target="#Sadamoto" aria-expanded="false" aria-controls="collapseExample" style="font-size: 25px;">
+                Shiru Sagisu
+              </button>
+        </div>
+
+        <div class="container-fluid">
+            <div class="collapse" id="Sadamoto">
+                <div class="container-fluid pb-3 border-bottom">
+                    <div class="row pt-4 row-cols-1 row-cols-sm-2 g-5 justify-content-center" style="font-family: 'Times New Roman', Times, serif;">
+                        <div class="col-lg-4">
+                            <div class="card h-100">
+                                <img src="Imagenes/Musica/shiro.jpg" class="card-img-top" alt="...">
+
+                                <div class="accordion" id="accordionExample" style="font-size: 18px;">
+                                    <div class="accordion-item">
+                                        <h2 class="accordion-header" id="headingOne">
+                                            <button style="font-size: 20px;" class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                                                Trabajos
+                                            </button>
+                                        </h2>
+                                        <div id="collapseOne" class="accordion-collapse collapse" aria-labelledby="headingOne" data-bs-parent="#accordionExample">
+                                            <div class="accordion-body">
+                                                <ul class="list-group">
+                                                    <li class="list-group-item">
+                                                        <a href="https://es.wikipedia.org/wiki/Neon_Genesis_Evangelion" target="_blank">Neon Genesis Evangelion</a>
+                                                    </li>
+                                                    <li class="list-group-item">
+                                                        <a href="https://es.wikipedia.org/wiki/Bleach" target="_blank">Bleach</a>
+                                                    </li>
+                                                    <li class="list-group-item">
+                                                        <a href="https://es.wikipedia.org/wiki/Magi_(manga)" target="_blank">Magi: The Labyrinth of Magic!</a>
+                                                    </li>
+                                                    <li class="list-group-item">
+                                                        <a href="https://es.wikipedia.org/wiki/Berserk_(manga)" target="_blank">Berserk</a>
+                                                    </li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="accordion-item">
+                                        <h2 class="accordion-header" id="headingTwo">
+                                            <button style="font-size: 20px;" class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                                          Más información
+                                        </button>
+                                        </h2>
+                                        <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#accordionExample">
+                                            <div class="accordion-body">
+                                                <ul class="list-group">
+                                                    <li class="list-group-item">Edad: 64 años</li>
+                                                    <li class="list-group-item">Fecha de nacimiento: 29 de Agosto de 1957</li>
+                                                    <li class="list-group-item">Nacionalidad: japón</li>
+                                                    <li class="list-group-item">Años activo: 1978-actualidad</li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="card-footer">
+                                    <a id="enlace" href="https://es.wikipedia.org/wiki/Shir%C5%8D_Sagisu" target="_blank" class="btn btn-light" role="button">
+                                        Ver más <span class="badge bg-black">➜</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <p class="lead text-center pt-2" style="font-size: 23px; color: white; font-family: 'Times New Roman', Times, serif;">
+            A continuación se muestran algunas de las canciones más famosas de la saga:
+        </p>
+        <div class="alert alert-warning alert-dismissible fade show text-center" role="alert">
+            Usted está ahora en la página sobre <strong>música</strong>, si desea ir al menú de navegación, haga <a href="#footer">click aquí </a>
+            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+        </div>
+    </div>
+
+    <!--Sección de música-->
+
+    <div class="container-fluid" style="background-color: #66BBD9;">
+
+        <div id="1" class="container-fluid">
+            <!--Primer canc-->
+            <h4 class="display-4 text-black pt-4 pb-5 text-center">
+                <strong><em>A cruel angel's thesis</em></strong>
+            </h4>
+            <p class="text-black text-center pb-3" style="font-size: 30px; width: 95%;"> Este es el opening, o tema de entrada del anime, conocido por muchísima gente, fue compuesto por Hidetoshi Sato, es interpretado por Yoko Takahashi y fue escrito por Oikawa Neko.
+                <a style="color: white;" href="https://www.youtube.com/watch?v=k8ozVkIkr-g" target="_blank">Escuchar (youtube).</a>
+            </p>
+
+
+            <!--Cards-->
+            <div class="container-fluid pb-3 border-bottom">
+                <div class="row row-cols-1 row-cols-sm-2 g-5 justify-content-center" style="font-family: 'Times New Roman', Times, serif;">
+                    <div class="col-lg-3">
+                        <div class="card h-100">
+                            <img src="Imagenes/Musica/Hidetoshi.jpg" class="card-img-top" alt="...">
+                            <div class="card-body bg-black border-top">
+                                <h5 class="card-title text-white border-bottom">Hidetoshi Sato</h5>
+                                <p style="font-size: 20px;" class="card-text text-white pt-2">(1950) Compositor de la canción. Para más información revisar el link de abajo.</p>
+                            </div>
+                            <div class="card-footer">
+                                <a id="enlace" href="https://evangelion.fandom.com/es/wiki/Hidetoshi_Sato" target="_blank" class="btn btn-light" role="button">
+                                    Ver más <span class="badge bg-black">➜</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3">
+                        <div class="card h-100">
+                            <img src="Imagenes/Musica/yoko.jpg" class="card-img-top" alt="...">
+                            <div class="card-body bg-black border-top">
+                                <h5 class="card-title text-white border-bottom">Yoko Takahashi</h5>
+                                <p style="font-size: 20px;" class="card-text text-white pt-2">(1966) Interprete de la canción. Para más información revisar el link de abajo.</p>
+                            </div>
+                            <div class="card-footer">
+                                <a id="enlace" href="https://es.wikipedia.org/wiki/Y%C5%8Dko_Takahashi" target="_blank" class="btn btn-light" role="button">
+                                    Ver más <span class="badge bg-black">➜</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3">
+                        <div class="card h-100">
+                            <img src="Imagenes/Musica/neko.jpg" class="card-img-top" alt="...">
+                            <div class="card-body bg-black border-top">
+                                <h5 class="card-title text-white border-bottom">Neko Oikawa</h5>
+                                <p style="font-size: 20px;" class="card-text text-white pt-2">(1960) Escritora de la letra de la canción. Para más información ver el enlace de abajo.</p>
+                            </div>
+                            <div class="card-footer">
+                                <a id="enlace" href="https://en.wikipedia.org/wiki/Neko_Oikawa" target="_blank" class="btn btn-light" role="button">
+                                    Ver más (inglés) <span class="badge bg-black">➜</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="2" class="container-fluid">
+        <!--segunda canc-->
+        <h4 class="display-4 text-black pt-4 pb-5 text-center">
+            <strong><em>Fly me to the moon</em></strong>
+        </h4>
+        <p class="text-black text-center pb-3" style="font-size: 30px; width: 95%;"> Este es el outro, o tema de cierre del anime, también se volvió bastante famoso, el escritor original fue Bart Howard en 1954, con el título original de "In Other Words", para años después, ser reenombrada a "Fly me to the moon". En el anime es
+            interpretada por Yoko Takahashi.
+            <a style="color: white;" href="https://www.youtube.com/watch?v=7hPtMXyHFQw" target="_blank">Escuchar (youtube).</a>
+        </p>
+
+
+        <!--Cards-->
+        <div class="container-fluid pb-3 border-bottom">
+            <div class="row row-cols-1 row-cols-sm-2 g-5 justify-content-center" style="font-family: 'Times New Roman', Times, serif;">
+                <div class="col-lg-3">
+                    <div class="card h-100">
+                        <img src="Imagenes/Musica/bart.jpg" class="card-img-top" alt="...">
+                        <div class="card-body bg-black border-top">
+                            <h5 class="card-title text-white border-bottom">Bart Howard</h5>
+                            <p style="font-size: 20px;" class="card-text text-white pt-2">(1915) Compositor de la canción. Para más información revisar el link de abajo.</p>
+                        </div>
+                        <div class="card-footer">
+                            <a id="enlace" href="https://es.wikipedia.org/wiki/Bart_Howard" target="_blank" class="btn btn-light" role="button">
+                                    Ver más <span class="badge bg-black">➜</span>
+                                </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3">
+                    <div class="card h-100">
+                        <img src="Imagenes/Musica/yoko.jpg" class="card-img-top" alt="...">
+                        <div class="card-body bg-black border-top">
+                            <h5 class="card-title text-white border-bottom">Yoko Takahashi</h5>
+                            <p style="font-size: 20px;" class="card-text text-white pt-2">(1966) Interprete de la canción. Para más información revisar el link de abajo.</p>
+                        </div>
+                        <div class="card-footer">
+                            <a id="enlace" href="https://es.wikipedia.org/wiki/Y%C5%8Dko_Takahashi" target="_blank" class="btn btn-light" role="button">
+                                    Ver más <span class="badge bg-black">➜</span>
+                                </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="3" class="container-fluid" style="background-color: #66BBD9;">
+        <!--tercera canc-->
+        <h4 class="display-4 text-black pt-4 pb-5 text-center">
+            <strong><em>KOMM, SUSSER TOD</em></strong>
+        </h4>
+        <p class="text-black text-center pb-3" style="font-size: 30px; width: 95%;"> Esta canción, muy conocida, usada en la parte final de la película <em>The end of Evangelion</em>, fue compuesta por Shiro Sagisu, y es interpretada por Arianne.
+            <a style="color: white;" href="https://www.youtube.com/watch?v=rQiHzcdUPAU" target="_blank">Escuchar (youtube).</a>
+        </p>
+
+
+        <!--Cards-->
+        <div class="container-fluid pb-3 border-bottom">
+            <div class="row row-cols-1 row-cols-sm-2 g-5 justify-content-center" style="font-family: 'Times New Roman', Times, serif;">
+                <div class="col-lg-3">
+                    <div class="card h-100">
+                        <img src="Imagenes/Musica/shiro.jpg" class="card-img-top" alt="...">
+                        <div class="card-body bg-black border-top">
+                            <h5 class="card-title text-white border-bottom">Shiro Sagisu</h5>
+                            <p style="font-size: 20px;" class="card-text text-white pt-2">(1950) Compositor de la canción (y una gran parte de las canciones en general). Para más información revisar el link de abajo.</p>
+                        </div>
+                        <div class="card-footer">
+                            <a id="enlace" href="https://es.wikipedia.org/wiki/Shir%C5%8D_Sagisu" target="_blank" class="btn btn-light" role="button">
+                    Ver más <span class="badge bg-black">➜</span>
+                </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3">
+                    <div class="card h-100">
+                        <img src="Imagenes/Musica/arianne.jpg" class="card-img-top" alt="...">
+                        <div class="card-body bg-black border-top">
+                            <h5 class="card-title text-white border-bottom">Arianne</h5>
+                            <p style="font-size: 20px;" class="card-text text-white pt-2">(1989) Interprete de la canción. Para más información revisar el link de abajo.</p>
+                        </div>
+                        <div class="card-footer">
+                            <a id="enlace" href="https://www.last.fm/es/music/Arianne" target="_blank" class="btn btn-light" role="button">
+                    Ver más <span class="badge bg-black">➜</span>
+                </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="4" class="container-fluid">
+        <!--cuarta canc-->
+        <h4 class="display-4 text-black pt-4 pb-5 text-center">
+            <strong><em>One Last Kiss</em></strong>
+        </h4>
+        <p class="text-black text-center pb-3" style="font-size: 30px; width: 95%;">Esta canción fue usada en el tema promocional de <em>Evangelion 3.0 + 1.0 Thrice Upon a Time</em>, gracias a esto, también se hizo muy conocida esta canción, producida por Hikaru Utada y Nariaki Obukuro, y cantada también por Hikaru Utada.
+            <a style="color: white;" href="https://www.youtube.com/watch?v=0Uhh62MUEic" target="_blank">Escuchar (youtube).</a>
+        </p>
+
+
+        <!--Cards-->
+        <div class="container-fluid pb-3">
+            <div class="row row-cols-1 row-cols-sm-2 g-5 justify-content-center" style="font-family: 'Times New Roman', Times, serif;">
+                <div class="col-lg-3">
+                    <div class="card h-100">
+                        <img src="Imagenes/Musica/hikaru.jpg" class="card-img-top" alt="...">
+                        <div class="card-body bg-black border-top">
+                            <h5 class="card-title text-white border-bottom">Hikaru Utada</h5>
+                            <p style="font-size: 20px;" class="card-text text-white pt-2">(1983) Co-productora de la canción e interprete de la misma. Para más información ver el enlace de abajo.</p>
+                        </div>
+                        <div class="card-footer">
+                            <a id="enlace" href="https://es.wikipedia.org/wiki/Hikaru_Utada" target="_blank" class="btn btn-light" role="button">
+                            Ver más <span class="badge bg-black">➜</span>
+                        </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3">
+                    <div class="card h-100">
+                        <img src="Imagenes/Musica/okuburo.jpg" class="card-img-top" alt="...">
+                        <div class="card-body bg-black border-top">
+                            <h5 class="card-title text-white border-bottom">Nariaki Obukuro</h5>
+                            <p style="font-size: 20px;" class="card-text text-white pt-2">(1991) Co-productor de la canción. Para más información revisar el link de abajo.</p>
+                        </div>
+                        <div class="card-footer">
+                            <a id="enlace" href="https://en.wikipedia.org/wiki/Nariaki_Obukuro" target="_blank" class="btn btn-light" role="button">
+                            Ver más <span class="badge bg-black">➜</span>
+                        </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!--Sección carousel-->
+    <div id="carousel" class="container-fluid pt-3 pb-3" style="background-color: #66BBD9;">
+        <div class="container-fluid">
+            <div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                </div>
+                <div class="carousel-inner">
+                    <div class="carousel-item active" style="background-image: url(Imagenes/Musica/slider_1.jpg);">
+
+                        <div class="carousel-caption d-none d-md-block">
+                            <h4 class="bg-black">Escuchar toda la música de Evangelion (Spotify)</h4>
+                            <a href="https://open.spotify.com/artist/5k3NfhEeZHpouIGDpjKOPo?si=2krtKYsTRxKWsotchSYDyw&dl_branch=1" target="_blank" class="btn btn-light" role="button">
+                                Click aquí <span class="badge bg-black">➜</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item" style="background-image: url(Imagenes/Musica/slider_2.webp);">
+
+                        <div class="carousel-caption d-none d-md-block">
+                            <h4 class="bg-black">Escuchar toda la música de Evangelion (Youtube)</h4>
+                            <p>
+                                <a href="https://www.youtube.com/channel/UCX1eEXAVyXoPviRXoEgKipQ" target="_blank" class="btn btn-light" role="button">
+                                    Click aquí <span class="badge bg-black">➜</span>
+                                </a>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+                  <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                  <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+                  <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                  <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+
+        </div>
+    </div>
+
+    <!--Menú de navegación-->
+    <div id="bot" class="container-fluid p-4 text-center">
+        <h6 id="men_nav" class="display-6 pb-2 text-center mx-auto">
+            Menú de navegación
+        </h6>
+
+        <div id="btn_group" class="btn-group pt-4">
+            <a id="bot_nav" href="index.html" class="btn btn-success" role="button">Inicio</a>
+            <a id="bot_nav" href="Orden.html" class="btn btn-info" role="button">Orden</a>
+            <a id="bot_nav" href="Rebuild.html" class="btn btn-success" role="button">Rebuild of Evangelion</a>
+            <a id="bot_nav" href="Hideaki.html" class="btn btn-info" role="button">Creador</a>
+            <a id="bot_nav" href="Personajes.html" class="btn btn-success" role="button">Personajes</a>
+        </div>
+    </div>
+
+    <!--Contacto-->
+    <footer id="footer" style="color: white; font-family: 'Times New Roman', Times, serif;">
+        <div id="footer" class="container-fluid text-black p-3">
+
+            <div class="row">
+                <div class="col-12 text-light text-center">
+                    <h1 class="display-6 pb-3" style="font-family: 'Times New Roman', Times, serif;">Contacto</h1>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-4 text-light text-center border-end">
+                    <p style="font-size: 20px;">Derechos reservados &copy: Josué Neftali Cazares Saldaña</p>
+                </div>
+                <div class="col-4 text-light text-center">
+                    <p style="font-size: 20px">Institución: CBTIS 145 "Venustiano Carranza" -- 5APM</p>
+                </div>
+                <div class="col-4 text-light text-center border-start">
+                    <p style="font-size: 20px">Derechos reservados &copy: Jorge Emiliano Cortes Sánchez</p>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-4 text-light text-center border-end">
+                    <p>Correo electrónico:
+                        <a href="mailto:jben1539@gmail.com" style="text-decoration: none;" class="text-center">
+                        click aquí
+                    </a>
+                    </p>
+                </div>
+                <div class="col-4 text-light text-center">
+                    <p>Página web:
+                        <a href="http://cbtis145.mx/index.php/inicio/index" target="_blank" style="text-decoration: none;">
+                        click aquí
+                    </a>
+                    </p>
+                </div>
+                <div class="col-4 text-light text-center border-start">
+                    <p>Correo electrónico:
+                        <a href="mailto:jecs1704cs@gmail.com" style="text-decoration: none;">
+                        click aquí
+                        </a>
+                    </p>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-4 text-light text-center border-end">
+                    <p>Instagram: <a href="https://www.instagram.com/neftali_cazares/" target="_blank" style="text-decoration: none;">neftali_cazares</a></p>
+                </div>
+                <div class="col-4 text-light text-center">
+                    <p>Ubicación:
+                        <a href="https://goo.gl/maps/Y5X1n9iVATALp5NC6" target="_blank" style="text-decoration: none;">click aquí</a>
+                    </p>
+                </div>
+                <div class="col-4 text-light text-center border-start">
+                    <p>Instagram:
+                        <a href="https://www.instagram.com/emi_cor49/" target="_blank" style="text-decoration: none;">emi_cor49</a>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+
+
+
+    <!-- Option 1: Bootstrap Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.1/dist/js/bootstrap.bundle.min.js" integrity="sha384-/bQdsTh/da6pkI1MST/rWKFNjaCP5gBSY4sEBT38Q/9RBh9AH40zEOg7Hlq2THRZ" crossorigin="anonymous"></script>
+</body>
+
+</html>
